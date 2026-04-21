@@ -1,0 +1,36 @@
+public class ArraySumAvg {
+    public static void main(String[] args) {
+        public class ArrayUtility {
+    public static int[] inputArray(){
+        Scanner input = new Scanner(System.in);
+        System.out.println("Please Enter The Size Of The Element");
+        int size = input.nextInt();
+        int[] arr = new int[size];
+        for (int i = 0;i<size;i++){
+            System.out.print("The Value Of Element is "+(i+1)+" :");
+            arr[i] = input.nextInt();
+        }
+        return arr;
+    }
+}
+        System.out.println("Welcome to Sum And Average Calculator");
+        int[] number =  ArrayUtility.inputArray();
+        long sum = sum(number);
+        double avg = avg(number);
+        System.out.println("Sum of Number is: "+ sum);
+        System.out.println("Average of Number is: "+ avg);
+    }
+    public static long sum(int[] number){
+        long sum = 0;
+        int i = 0;
+        while(i< number.length){
+            sum += number[i];
+            i++;
+        }
+        return sum;
+    }
+    public static double avg(int[] number){
+        double sum = sum(number);
+        return (sum/ number.length);
+    }
+}
